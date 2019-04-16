@@ -1,4 +1,4 @@
-Welcome to the IRememberGame wiki!
+Welcome to the "I Remember" Game wiki!
 
 * [Story](https://github.com/Aenathema/IRememberGame/wiki/Story)
 * [Art Style](https://github.com/Aenathema/IRememberGame/wiki/Art-Style)
