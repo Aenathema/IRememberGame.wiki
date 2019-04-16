@@ -1,9 +1,9 @@
 # YEET2, the yeetening
 
-## * Screenshot Mockups
+## Screenshot Mockups
 
-## * Character Concept
-### * The Girl
+## Character Concept
+### The Girl
 
 
-## * Monster Concepts
+## Monster Concepts
