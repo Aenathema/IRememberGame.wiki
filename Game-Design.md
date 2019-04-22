@@ -35,7 +35,9 @@ Artistic inspiration has been drawn mainly from [Deemo](https://itunes.apple.com
 * [DARQ](https://store.steampowered.com/app/433550/DARQ/)
 * [Oxenfree](https://store.steampowered.com/app/388880/Oxenfree/)
 
-_Pinterest board can be found [here.](https://pin.it/m5jahk7l7qe3jq)_
+The Art Style page can be found [here](https://github.com/Aenathema/IRememberGame/wiki/Art-Style).
+
+_Pinterest board can be found [here](https://pin.it/m5jahk7l7qe3jq).
 
 # Features
 
