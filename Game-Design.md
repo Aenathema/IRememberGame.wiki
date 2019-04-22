@@ -37,7 +37,7 @@ Artistic inspiration has been drawn mainly from [Deemo](https://itunes.apple.com
 
 The Art Style page can be found [here](https://github.com/Aenathema/IRememberGame/wiki/Art-Style).
 
-_Pinterest board can be found [here](https://pin.it/m5jahk7l7qe3jq).
+The Pinterest board can be found [here](https://pin.it/m5jahk7l7qe3jq).
 
 # Features
 
