@@ -44,7 +44,7 @@ NPCs are found occasionally within levels. Upon clicking on them, the Player can
 The player can collect items that are scattered throughout levels, which contribute to the story. The more items collected in the level, the clearer the end "cutscene" will be once the level is completed. Failing to collect these items will result in certain words/parts of the picture being blurred out and unreadable, symbolic of the Girl failing to remember aspects about her past.
 
 ## UI
-The UI will be minimal and not invasive to allow for more viewing space, and so the player is focused on the scene. It will display the player's health bar (_top left?_) and a simple indicator of the number of items collected in the level(_top right?_).
+The UI will be minimal and not invasive to allow for more viewing space, and so the player is focused on the scene. It will display the player's health bar (_top left?_) and a simple indicator of the number of items collected in the level (_top right?_).
 
 ## Level Design
 Each level is directly tied to a 10 year period (approximately) in the Girl's life, and playing the level is representative of her reliving these memories of that period of her life.
