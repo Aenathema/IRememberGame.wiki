@@ -37,7 +37,7 @@ Artistic inspiration has been drawn mainly from [Deemo](https://itunes.apple.com
 
 _Pinterest board can be found [here.](https://pin.it/m5jahk7l7qe3jq)_
 
-## Features:
+# Features
 
 How the player will interact with in-game assets:
 * Player may interact with NPCs which give hints when player is stuck, or may optionally add detail to the story. Players can also collect items which contribute to the story, revealing parts of a picture to the player to represent the character's memory, therefore allowing the protagonist to remember her past faster.
