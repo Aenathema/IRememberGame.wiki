@@ -1,5 +1,27 @@
 _I Remember_ is a 3D side-scrolling platformer that utilises a 2D background.
 
+Audience: Late high school to early adult (15-25). Focus on girls, and casual gamers.
+
+Engine: Unity
+
+***
+
+# Design Pillars
+
+## 1. Psychological (_this may need to be updated?_)
+
+???
+
+## 2. 3D Side-scroller
+
+The player should encounter obstacles (monsters/puzzles) that will challenge them through the level.
+
+## 3. Atmospheric and Story Driven
+
+Everything should tie back to the story of the girl finding her memories.
+
+***
+
 # Gameplay
 
 ## Player Controls
@@ -13,7 +35,7 @@ _I Remember_ is a 3D side-scrolling platformer that utilises a 2D background.
 * The player walks over items to collect them.
 
 ## Monsters
-Monsters are AI-controlled characters who will attack the player. As the player cannot attack, these monsters cannot be killed, only avoided. 
+Monsters are AI-controlled characters who will attack the player. As the player cannot attack, these monsters cannot be killed, only avoided. Like the player, they can move left, right, and can jump onto platforms.
 
 ## NPCs
 NPCs are found occasionally within levels. Upon clicking on them, the Player can talk to the NPC, who will provide hints/add detail to the overarching story. Talking to them is not required. They cannot be killed.
@@ -23,6 +45,22 @@ The player can collect items that are scattered throughout levels, which contrib
 
 ## UI
 The UI will be minimal and not invasive to allow for more viewing space, and so the player is focused on the scene. It will display the player's health bar (_top left?_) and a simple indicator of the number of items collected in the level(_top right?_).
+
+## Level Design
+Each level is directly tied to a 10 year period (approximately) in the Girl's life, and playing the level is representative of her reliving these memories of that period of her life.
+
+The left side of the screen features a black fog (?) that will slowly creep towards the right if a player spends too long in an area. Entering this fog will damage the player's health. 
+
+### Level 1 - Ages 0 - 10
+* Introduction period - getting the player used to the mechanics
+* The Girl's Home
+* NPC: Parents / Siblings?
+* Items: Childhood toys
+
+## Level 2 - Ages 10 - 20
+* The Girl's School? (NPC - Friends?)
+
+***
 
 # Visual Target
 The game will place an emphasis on the beautiful visual and the story as opposed to the gameplay. It will be artistic and atmospheric. 
@@ -38,6 +76,8 @@ Artistic inspiration has been drawn mainly from [Deemo](https://itunes.apple.com
 The Art Style page can be found [here](https://github.com/Aenathema/IRememberGame/wiki/Art-Style).
 
 The Pinterest board can be found [here](https://pin.it/m5jahk7l7qe3jq).
+
+***
 
 # Features
 
