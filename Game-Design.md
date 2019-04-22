@@ -67,13 +67,14 @@ The left side of the screen features a black fog (?) that will slowly creep towa
 # Visual Target
 The game will place an emphasis on the beautiful visual and the story as opposed to the gameplay. It will be artistic and atmospheric. 
 
-Artistic inspiration has been drawn mainly from [Deemo](https://itunes.apple.com/us/app/deemo/id700637744?mt=8), but other sources include:
+Artistic inspiration has been drawn mainly from [Deemo](https://itunes.apple.com/us/app/deemo/id700637744?mt=8), but other sources of inspiration include:
 * Dice Tsutsumi / Tonko House
 * [Hollow Knight](https://store.steampowered.com/app/367520/Hollow_Knight/)
 * [SpaceTone](https://store.steampowered.com/app/865870/SpaceTone/)
 * [Forgotten Anne](https://store.steampowered.com/app/542050/Forgotton_Anne/)
 * [DARQ](https://store.steampowered.com/app/433550/DARQ/)
 * [Oxenfree](https://store.steampowered.com/app/388880/Oxenfree/)
+* [INSIDE](https://store.steampowered.com/app/304430/INSIDE/)
 
 The Art Style page can be found [here](https://github.com/Aenathema/IRememberGame/wiki/Art-Style).
 
