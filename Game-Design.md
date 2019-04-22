@@ -24,7 +24,7 @@ The player can collect items that are scattered throughout levels, which contrib
 ## UI
 The UI will be minimal and not invasive to allow for more viewing space, and so the player is focused on the scene. It will display the player's health bar (_top left?_) and a simple indicator of the number of items collected in the level(_top right?_).
 
-## Visual Target
+# Visual Target
 The game will place an emphasis on the beautiful visual and the story as opposed to the gameplay. It will be artistic and atmospheric. 
 
 Artistic inspiration has been drawn mainly from [Deemo](https://itunes.apple.com/us/app/deemo/id700637744?mt=8), but other sources include:
