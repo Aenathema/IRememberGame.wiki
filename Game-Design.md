@@ -1,6 +1,6 @@
 _I Remember_ is a 3D side-scrolling platformer that utilises a 2D background.
 
-Audience: Late high school to early adult (15-25). Focus on girls, and casual gamers.
+Audience: Late high school to early adult (15-25), with a focus on girls, and casual gamers.
 
 Engine: Unity
 
@@ -57,7 +57,7 @@ The left side of the screen features a black fog (?) that will slowly creep towa
 * NPC: Parents / Siblings?
 * Items: Childhood toys
 
-## Level 2 - Ages 10 - 20
+### Level 2 - Ages 10 - 20
 * The Girl's School? (NPC - Friends?)
 
 ***
