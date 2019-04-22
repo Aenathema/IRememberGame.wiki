@@ -58,7 +58,9 @@ The left side of the screen features a black fog (?) that will slowly creep towa
 * Items: Childhood toys
 
 ### Level 2 - Ages 10 - 20
-* The Girl's School? (NPC - Friends?)
+* The Girl's School?
+* NPC: Friends?
+* Items: ???
 
 ***
 
