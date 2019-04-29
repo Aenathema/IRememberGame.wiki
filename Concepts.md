@@ -9,4 +9,8 @@
 
 ![The Girl: initial turnaround concept](https://media.discordapp.net/attachments/562512889718505481/569080546462924820/girl_side_concepts.png?width=507&height=429)
 
+![The Girl: colour exploration]
+![Colour exploration](https://media.discordapp.net/attachments/562512889718505481/571342090211033092/Girl_coloured.jpg?width=720&height=430)
+
+
 ## Monster Concepts
