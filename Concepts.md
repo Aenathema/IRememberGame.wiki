@@ -1,4 +1,4 @@
-# YEET2, the yeetening
+# Concept Art
 
 ## Screenshot Mockups
 
