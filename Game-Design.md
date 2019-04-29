@@ -36,6 +36,7 @@ Everything should tie back to the story of the girl finding her memories.
 
 ## Monsters
 Monsters are AI-controlled characters who will attack the player. As the player cannot attack, these monsters cannot be killed, only avoided. There are two main types of monster - the first are stationary and attack the player if they get too close, the second move in a set path from side to side and will attack the player if they enter the monster's patrolling area. Like the player, they can move left and right, but they cannot jump onto platforms.
+Each level will have a "boss" towards the end of the level, which is generally a larger monster with a more complicated AI behaviour, such as charging at the player if they enter its line of sight. Only by getting past the boss can the player reach the end.
 
 ## NPCs
 NPCs are found occasionally within levels. Upon clicking on them, the Player can talk to the NPC, who will provide hints/add detail to the overarching story. Small speech bubbles of text will pop up, but these encounters are not interactable (i.e. the player cannot talk back to them). Talking to them is not required. They cannot be killed.
