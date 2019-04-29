@@ -13,6 +13,12 @@
 
 ![The Girl colour exploration by JJE](https://media.discordapp.net/attachments/562512889718505481/571342090211033092/Girl_coloured.jpg?width=720&height=430)
 
+![Colour exploration 1](https://cdn.discordapp.com/attachments/562512889718505481/571695598777008148/Girl_colour_1.png)
+
+![Colour exploration 2](https://cdn.discordapp.com/attachments/562512889718505481/571695668234551299/Girl_colour_7.png)
+
+![Colour exploration 3](https://cdn.discordapp.com/attachments/562512889718505481/571695739755823111/Girl_colour_10.png)
+
 ### NPCs
 
 ### Monster Concepts
