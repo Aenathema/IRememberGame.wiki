@@ -6,6 +6,7 @@
 
 ## Character Concept
 ### The Girl
+![Initial Girl design by JN](https://cdn.discordapp.com/attachments/562512889718505481/563246520787402752/The_Girl.png)
 
 ![The Girl: thumbnails by JJE](https://cdn.discordapp.com/attachments/562512889718505481/567327425151893514/girl.png)
 
