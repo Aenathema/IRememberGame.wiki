@@ -35,13 +35,13 @@ Everything should tie back to the story of the girl finding her memories.
 * The player walks over items to collect them.
 
 ## Monsters
-Monsters are AI-controlled characters who will attack the player. As the player cannot attack, these monsters cannot be killed, only avoided. Like the player, they can move left, right, and can jump onto platforms.
+Monsters are AI-controlled characters who will attack the player. As the player cannot attack, these monsters cannot be killed, only avoided. There are two main types of monster - the first are stationary and attack the player if they get too close, the second move in a set path from side to side and will attack the player if they enter the monster's patrolling area. Like the player, they can move left and right, but they cannot jump onto platforms.
 
 ## NPCs
-NPCs are found occasionally within levels. Upon clicking on them, the Player can talk to the NPC, who will provide hints/add detail to the overarching story. Talking to them is not required. They cannot be killed.
+NPCs are found occasionally within levels. Upon clicking on them, the Player can talk to the NPC, who will provide hints/add detail to the overarching story. Small speech bubbles of text will pop up, but these encounters are not interactable (i.e. the player cannot talk back to them). Talking to them is not required. They cannot be killed.
 
 ## Items
-The player can collect items that are scattered throughout levels, which contribute to the story. The more items collected in the level, the clearer the end "cutscene" will be once the level is completed. Failing to collect these items will result in certain words/parts of the picture being blurred out and unreadable, symbolic of the Girl failing to remember aspects about her past.
+The player can collect items that are scattered throughout levels, which contribute to the story. Items will hover in place and disappear when they are collected. The more items collected in the level, the clearer the end "cutscene" will be once the level is completed. Failing to collect these items will result in certain words/parts of the picture being blurred out and unreadable, symbolic of the Girl failing to remember aspects about her past.
 
 ## UI
 The UI will be minimal and not invasive to allow for more viewing space, and so the player is focused on the scene. It will display the player's health bar (_top left?_) and a simple indicator of the number of items collected in the level (_top right?_).
@@ -79,6 +79,12 @@ Artistic inspiration has been drawn mainly from [Deemo](https://itunes.apple.com
 The Art Style page can be found [here](https://github.com/Aenathema/IRememberGame/wiki/Art-Style).
 
 The Pinterest board can be found [here](https://pin.it/m5jahk7l7qe3jq).
+
+***
+
+# Five Minute Experience
+
+When the game begins, the player is immediately thrown into the first level. As the platforming mechanics are simple to pick up and for people that have played games before, will be almost instinctual, the game does not have a tutorial. The player finds the girl in an open space with empty space to her right, encouraging the player to move to the right in typical 2D platformer fashion. Here, the player encounters a door to a house, where the level's platforming begins. The level will begin with lower, longer platforms and will be structured to help teach the player about the nature of the monsters in a safe environment. As the player progresses through the level, these platforms become more challenging and the monsters more tricky to escape from. The player will want to continue playing the game to see what lies at the end of the level, to see what the significance of the items are and to learn more about the story from the NPCs they will encounter during this first level.
 
 ***
 
