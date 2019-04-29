@@ -31,7 +31,7 @@ Everything should tie back to the story of the girl finding her memories.
 * Left-Click (only on NPCs) - Talk
 
 * Player movement and control should feel smooth and easy.
-* The player cannot attack, and must navigate her environment by utilising platforms to avoid monsters.
+* The player cannot attack, and must navigate the environment by utilising platforms to avoid monsters.
 * The player walks over items to collect them.
 
 ## Monsters
@@ -47,25 +47,20 @@ The player can collect items that are scattered throughout levels, which contrib
 The UI will be minimal and not invasive to allow for more viewing space, and so the player is focused on the scene. It will display the player's health bar (_top left?_) and a simple indicator of the number of items collected in the level (_top right?_).
 
 ## Level Design
-Each level is directly tied to a 10 year period (approximately) in the Girl's life, and playing the level is representative of her reliving these memories of that period of her life.
+Each level is directly tied to a 10 year period (approximately) in the Girl's life, and playing the level is representative of her reliving these memories of that period of her life. Only the first level will be created as a prototype.
 
 The left side of the screen features a black fog (?) that will slowly creep towards the right if a player spends too long in an area. Entering this fog will damage the player's health. 
 
 ### Level 1 - Ages 0 - 10
-* Introduction period - getting the player used to the mechanics
-* The Girl's Home
+* Features a small introduction period to get the player used to the mechanics
+* Setting: The Girl's Home
 * NPC: Parents / Siblings?
 * Items: Childhood toys
-
-### Level 2 - Ages 10 - 20
-* The Girl's School?
-* NPC: Friends?
-* Items: ???
 
 ***
 
 # Visual Target
-The game will place an emphasis on the beautiful visual and the story as opposed to the gameplay. It will be artistic and atmospheric. 
+The game will place an emphasis on the beautiful visuals and the story as opposed to the gameplay. It will be artistic and atmospheric. 
 
 Artistic inspiration has been drawn mainly from [Deemo](https://itunes.apple.com/us/app/deemo/id700637744?mt=8), but other sources of inspiration include:
 * Dice Tsutsumi / Tonko House
