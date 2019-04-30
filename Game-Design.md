@@ -50,7 +50,7 @@ The UI will be minimal and not invasive to allow for more viewing space, and so 
 ## Level Design
 Each level is directly tied to a 10 year period (approximately) in the Girl's life, and playing the level is representative of her reliving these memories of that period of her life. Only the first level will be created as a prototype.
 
-The left side of the screen features a black fog (?) that will slowly creep towards the right if a player spends too long in an area. Entering this fog will damage the player's health. 
+There will be a soft black vignette around the screen that will slowly creep inwards to provide a sense of urgency. It works on a timer (approx. 3 minutes), and the player must start again from the beginning of the level if the screen blacks out and the timer runs out. 
 
 ### Level 1 - Ages 0 - 10
 * Features a small introduction period to get the player used to the mechanics
@@ -80,7 +80,7 @@ The Pinterest board can be found [here](https://pin.it/m5jahk7l7qe3jq).
 
 # Five Minute Experience
 
-When the game begins, the player is immediately thrown into the first level. As the platforming mechanics are simple to pick up and for people that have played games before, will be almost instinctual, the game does not have a tutorial. The player finds the girl in an open space with empty space to her right, encouraging the player to move to the right in typical 2D platformer fashion. Here, the player encounters a door to a house, where the level's platforming begins. The level will begin with lower, longer platforms and will be structured to help teach the player about the nature of the monsters in a safe environment. As the player progresses through the level, these platforms become more challenging and the monsters more tricky to escape from. The player will want to continue playing the game to see what lies at the end of the level, to see what the significance of the items are and to learn more about the story from the NPCs they will encounter during this first level.
+When the game begins, the player is immediately thrown into the first level. A The player finds the girl in an open garden with empty space to her right, encouraging the player to move to the right in typical 2D platformer fashion. Here, the player encounters an NPC (family/imaginary friend) which will start to introduce story and guide the player towards their objective and begin to introduce the game mechanics. As the player advances, they will encounter a door to a house, where the level's platforming begins. The vignette around the screen will get slightly darker to signal that the timer has started. The level will be composed of rooms in a house and begin with lower, longer platforms and will be structured to help teach the player about the nature of the monsters in a safe environment. As the player progresses through the level, these platforms become more challenging and the monsters more tricky to escape from. The player will want to continue playing the game to see what lies at the end of the level, to see what the significance of the items are and to learn more about the story from the NPCs they will encounter during this first level.
 
 ***
 
