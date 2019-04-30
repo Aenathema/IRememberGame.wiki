@@ -28,3 +28,4 @@
 ![KB monster concept](https://cdn.discordapp.com/attachments/562512889718505481/568399182621310997/Monster2.png)
 
 ## Item Concepts
+
