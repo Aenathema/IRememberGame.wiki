@@ -10,15 +10,15 @@ Engine: Unity
 
 ## 1. Psychological (_this may need to be updated?_)
 
-???
+??? I Remember is psychological as the whole game revolves around a girl retaining her memories. As she progresses throughout the game, we see her emotional and mental state through atmosphere and art, as well as what parts of the story are revealed. For example, use of gloomy colours reflect her feelings during a particular moment in her life that the player is playing through. Eg, Players going through the attic in Level 1 may notice dark colours that reflect how scared the girl felt at that time in her childhood.
 
 ## 2. 3D Side-scroller
 
-The player should encounter obstacles (monsters/puzzles) that will challenge them through the level.
+The player should encounter obstacles (monsters/puzzles) that will challenge them through the level. The player can only move left, right, up (jump) and down. They cannot move 
 
 ## 3. Atmospheric and Story Driven
 
-Everything should tie back to the story of the girl finding her memories.
+Everything should tie back to the story of the girl finding her memories. As she progresses through each level, a part of her memory is unlocked and therefore reveals parts of her story. Interactable NPCs also help provide parts of her story and memories, as well as collecting items.
 
 ***
 
