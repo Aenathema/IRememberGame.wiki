@@ -9,5 +9,6 @@ The NPCs will be people from the Girl's life, such as friends and family, and wi
 ### The World
 The world for this game is based off of key moments from her life. It will go through her family home, her school days, perhaps her time travelling, her time at work, and her time with her own family. Each level will represent one of these time periods and will help to tell the story of the Girl. Each level will be brightly coloured and be set to a theme, however there will be darkness around the edges to indicate her fragile memory.
 ## Examples
+The Pinterest board can be found [here](https://pin.it/m5jahk7l7qe3jq).
 ## Concept Art
 Click [here](https://github.com/Aenathema/IRememberGame/wiki/Concepts) to see the gallery.
