@@ -44,5 +44,3 @@
 ![Game Icon Concept](https://media.discordapp.net/attachments/562512889718505481/578477262178091008/Logo_3.jpeg?width=320&height=301)
 ### Menu Concepts
 ![Menu Concept](https://media.discordapp.net/attachments/562512889718505481/578461548461424653/Screenshot_2019-05-16_13.59.21.png?width=401&height=214)
-
-## Early Test Videos
