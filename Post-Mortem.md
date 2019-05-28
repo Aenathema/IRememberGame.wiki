@@ -5,7 +5,7 @@
 * Everyone did their jobs
 
 # What didn't go so well?
-* Coding in Unity
+* Coding in Unity-eg. getting enemies confined to one room
 * Working with GitHub
 
 # What would you do differently?
