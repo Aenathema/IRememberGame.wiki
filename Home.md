@@ -5,6 +5,6 @@ Welcome to the "I Remember" Game wiki!
 * [Art Style](https://github.com/Aenathema/IRememberGame/wiki/Art-Style)
 * [Game Design](https://github.com/Aenathema/IRememberGame/wiki/Game-Design)
 * [Concepts](https://github.com/Aenathema/IRememberGame/wiki/Concepts)
-* Post-Mortem 
+* [Post-Mortem](https://github.com/Aenathema/IRememberGame/wiki/Post-Mortem) 
 
 
