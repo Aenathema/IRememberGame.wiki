@@ -12,6 +12,9 @@
 ## Background Concepts
 ![Kitchen Background](https://media.discordapp.net/attachments/562512889718505481/578172226973597702/Untitled_Artwork.png?width=959&height=192)
 ![Kitchen Background](https://media.discordapp.net/attachments/562512889718505481/578172253003317248/Untitled_Artwork_2.png?width=400&height=160)
+![Girl's Bedroom](https://media.discordapp.net/attachments/562512889718505481/583970575027011604/Untitled_Artwork.png?width=926&height=371)
+![Stairway 1](https://media.discordapp.net/attachments/562512889718505481/583917458499567616/Untitled_Artwork.png?width=535&height=428)
+![Stairway 2](https://media.discordapp.net/attachments/562512889718505481/583917456481845248/Untitled_Artwork.png?width=535&height=428)
 
 ### Background Assets
 ![Fridge 1](https://media.discordapp.net/attachments/562512889718505481/577469672165998593/image1.jpg?width=603&height=603)
@@ -56,5 +59,6 @@
 ![Photograph Concept](https://media.discordapp.net/attachments/562512889718505481/579128549987057666/Familyphoto.png?width=400&height=267)
 ![Photograph Concept](https://media.discordapp.net/attachments/562512889718505481/578209485215236132/image0.png?width=400&height=283)
 ![Photograph Concept](https://media.discordapp.net/attachments/562512889718505481/578209485965885451/image1.png?width=627&height=604)
+![Photograph for Level 1](https://cdn.discordapp.com/attachments/562512889718505481/582471702156673054/Photograph1WIP.jpg)
 
 
