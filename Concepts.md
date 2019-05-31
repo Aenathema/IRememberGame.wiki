@@ -15,12 +15,20 @@
 ![Girl's Bedroom](https://media.discordapp.net/attachments/562512889718505481/583970575027011604/Untitled_Artwork.png?width=926&height=371)
 ![Stairway 1](https://media.discordapp.net/attachments/562512889718505481/583917458499567616/Untitled_Artwork.png?width=535&height=428)
 ![Stairway 2](https://media.discordapp.net/attachments/562512889718505481/583917456481845248/Untitled_Artwork.png?width=535&height=428)
+![Hallway](https://media.discordapp.net/attachments/562512889718505481/569698255215001600/Hallway_concept.png?width=926&height=371)
+![Bathroom](https://media.discordapp.net/attachments/562512889718505481/569698156845989909/B_athroom_concept.png?width=926&height=371)
 
 ### Background Assets
 ![Fridge 1](https://media.discordapp.net/attachments/562512889718505481/577469672165998593/image1.jpg?width=603&height=603)
 ![Fridge 2](https://media.discordapp.net/attachments/562512889718505481/577469673080094731/image0.jpg?width=603&height=603)
 ![Fridge 3](https://media.discordapp.net/attachments/562512889718505481/577469673558507521/image2.jpg?width=603&height=603)
 ![Plants](https://media.discordapp.net/attachments/562512889718505481/577469672635629598/image3.jpg?width=517&height=604)
+![Paintings 1](https://media.discordapp.net/attachments/562512889718505481/577448511281430528/Painting_2.1.png?width=428&height=428)
+![Paintings 2](https://media.discordapp.net/attachments/562512889718505481/577448482994913280/boat.png?width=856&height=428)
+![Paintings 3](https://media.discordapp.net/attachments/562512889718505481/577328216176590848/Paintings.png?width=926&height=371)
+![Fences](https://media.discordapp.net/attachments/562512889718505481/577448459431313418/fence_bois.png?width=856&height=428)
+![Laundry](https://media.discordapp.net/attachments/562512889718505481/577448429316210689/Hamper.png?width=306&height=428)
+
 
 ## Character Concept
 ### The Girl
