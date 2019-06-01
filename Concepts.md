@@ -56,6 +56,13 @@
 ## Item Concepts
 ![Item Concepts](https://cdn.discordapp.com/attachments/490862522816004120/572631269536432128/Items2.png)
 
+## Level Design Concepts
+![Shar's layout](https://cdn.discordapp.com/attachments/562512889718505481/567573113391284234/image0.jpg)
+![Kiara's layout 1](https://cdn.discordapp.com/attachments/562512889718505481/571960838810763264/IMG20190428152630.jpg)
+![Kiara's layout 2](https://cdn.discordapp.com/attachments/562512889718505481/571960839364673547/IMG20190428152609.jpg)
+![Kiara's layout 3](https://cdn.discordapp.com/attachments/562512889718505481/571960839893024798/IMG20190428152649.jpg)
+![Final level layout](https://cdn.discordapp.com/attachments/562512889718505481/573394805393063936/Room_Layout.png)
+
 ## Other Concepts
 ### Game Icon
 ![Game Icon Concept](https://media.discordapp.net/attachments/562512889718505481/578477262178091008/Logo_3.jpeg?width=320&height=301)
